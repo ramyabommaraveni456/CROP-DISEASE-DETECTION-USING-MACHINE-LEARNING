@@ -1,0 +1,31 @@
+# Smart Agricultural AI Assistant - Requirements
+# All necessary Python packages for the application
+
+# Core web framework for AI interface
+gradio>=5.0.0
+
+# Image processing and computer vision
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# HTTP requests for NVIDIA API calls
+requests>=2.31.0
+
+# Data processing and numerical computing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Additional useful packages
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+
+# System requirements (built-in modules - no installation needed):
+# json - JSON handling
+# datetime - Date/time utilities  
+# sys, os, subprocess, time - System utilities
+# base64 - Base64 encoding
+# typing - Type hints
+# io - IO operations
